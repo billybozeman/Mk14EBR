@@ -1,0 +1,14 @@
+# Large or generated files stay out of the repo (ship them via GitHub Releases instead)
+*.ba2
+*.zip
+*.blend
+*.blend1
+*.dds
+*.png
+*.nif
+*.mesh
+*.glb
+*.fbx
+__pycache__/
+Backups/
+Export/

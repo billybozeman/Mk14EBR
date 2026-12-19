@@ -1,0 +1,37 @@
+[center][size=6][b]Mk 14 Enhanced Battle Rifle[/b][/size]
+[size=3]A new Old Earth battle rifle with its own models, attachments and skins[/size][/center]
+
+[size=4][b]About[/b][/size]
+The Mk 14 EBR comes to the Settled Systems. It's a 7.62mm battle rifle with its own models and textures, a full set of workbench mods built for it, and four looks. You can find it in the world as loot, on NPCs and at vendors. No vanilla records are edited.
+
+[size=4][b]Features[/b][/size]
+[list]
+[*]Uses the game's [b]7.62mm[/b] ammo, semi-automatic by default
+[*][b]Receivers:[/b] Semi-Automatic, Fully Automatic. Full-auto trades damage per shot for fire rate the way vanilla rifles do.
+[*][b]Internals:[/b] Hair Trigger, High Powered, High Velocity
+[*][b]Barrels:[/b] Standard, Long, Bull, Fluted, Stabilizing, each with its own model
+[*][b]Grips:[/b] Standard, Tactical (short vertical foregrip)
+[*][b]Magazines:[/b] Standard, Armor-Piercing, Large, Penetrator, Tactical, Whitehot
+[*][b]Optics:[/b] Iron Sights, Reflex Sight, Medium Scope, Long Scope, Recon Scope
+[*][b]Muzzles:[/b] Flash Hider, Compensator, Muzzle Brake, Suppressor
+[*][b]Lasers:[/b] Laser Sight, Recon Laser Sight
+[*][b]Skins:[/b] Desert digital camo (default), Snow Camo, Graphite, Constellation. Scopes match the skin.
+[*]Old Earth Hunting Rifle animations, vanilla rifle sound
+[/list]
+
+[size=4][b]Where to find it[/b][/size]
+The rifle is added at runtime to the Old Earth and sniper rifle leveled lists, so it drops from enemies and appears at vendors that sell those weapons. You can also spawn it from the console: [code]help Mk14 4[/code] then [code]player.additem <formID> 1[/code]
+
+[size=4][b]Requirements[/b][/size]
+Starfield. No script extender needed.
+
+[size=4][b]Installation[/b][/size]
+Install with Vortex or Mod Organizer 2 and enable [b]Mk14EBR.esp[/b]. For a manual install, copy Mk14EBR.esp and both Mk14EBR .ba2 files into Starfield\Data and enable the plugin.
+
+[size=4][b]Compatibility[/b][/size]
+New records only, with Starfield.esm as the only master. The rifle is added to leveled lists by script, so it works alongside leveled list mods.
+
+[size=4][b]Credits[/b][/size]
+[b]3D model:[/b] "mk 14 enhanced" ([url=https://skfb.ly/oGp7T]https://skfb.ly/oGp7T[/url]) by Soroush Shokouhi is licensed under Creative Commons Attribution ([url=http://creativecommons.org/licenses/by/4.0/]http://creativecommons.org/licenses/by/4.0/[/url]). Modified for Starfield.
+Thanks to Rayzel for the pointers on how Starfield handles receiver damage.
+Tools: Blender, Starfield Blender Extension (MrTrilB), Starfield Creation Kit, SF1Edit.

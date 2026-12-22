@@ -14,7 +14,7 @@ This repository holds the tools and sources used to build it.
 | `blender/` | Blender 5.x scripts (run in order 01 to 20) that prepare the Sketchfab model, bake textures, generate the camo patterns and export the NIFs with the Starfield Blender Extension |
 | `tools/` | Python helpers that patch exporter issues in the NIFs (connect-point names, projectile node, decal scale), add mount points, replace strings, encode BC1 textures; plus a cleanup script |
 | `papyrus/` | Source of the quest script that adds the rifle to leveled lists and gives the player the receiver damage perk |
-| `plugin/` | `Mk14EBR.esp` (open in the Starfield Creation Kit or SF1Edit) |
+| `plugin/` | `Mk14EBR.esm`, the released small-master plugin (open in SF1Edit or the Starfield Creation Kit) |
 | `packaging/` | `Mk14EBR.achlist`, the file list used by the Creation Kit to pack the two .ba2 archives |
 | `docs/` | The mod readme and the Nexus page text |
 
@@ -25,7 +25,7 @@ This repository holds the tools and sources used to build it.
 2. Run the `blender/` scripts in number order (each script's header explains what it does).
 3. After each NIF export, run the fixes in `tools/` (`nif_fix_projectile_and_decal_scale.py`,
    then `nif_fix_connectpoint_name.py`, then `nif_add_mounts.py` for the body).
-4. Copy the exported files into `Starfield\Data`, open `plugin/Mk14EBR.esp` in the Creation Kit,
+4. Copy the exported files into `Starfield\Data`, open `plugin/Mk14EBR.esm` in the Creation Kit,
    compile the Papyrus script and pack with **File > Pack files** using `packaging/Mk14EBR.achlist`.
 
 ## Credits

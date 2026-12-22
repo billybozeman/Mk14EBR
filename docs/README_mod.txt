@@ -1,6 +1,6 @@
 Mk 14 Enhanced Battle Rifle (Mk14EBR) for Starfield
 ===================================================
-Version 1.0
+Version 1.0.1
 
 A new Old Earth battle rifle: the Mk 14 Enhanced Battle Rifle, with its own models,
 textures, attachments and skins. It works with the standard weapon workbench and turns up
@@ -47,12 +47,24 @@ REQUIREMENTS
 INSTALLATION
 ------------
 Mod manager (recommended): install the archive with Vortex or Mod Organizer 2 and enable
-Mk14EBR.esp.
+Mk14EBR.esm.
 
-Manual: copy Mk14EBR.esp, "Mk14EBR - Main.ba2" and "Mk14EBR - Textures.ba2" into
+Manual: copy Mk14EBR.esm, "Mk14EBR - Main.ba2" and "Mk14EBR - Textures.ba2" into
     Starfield\Data
-and enable Mk14EBR.esp in your plugin list (the in-game Creations load order, or a
-Plugins.txt line *Mk14EBR.esp).
+and enable Mk14EBR.esm in your plugin list (Plugins.txt line *Mk14EBR.esm).
+
+The plugin is a small master (ESM, light), so it doesn't use up a full load order slot.
+
+
+UPDATING FROM 1.0
+-----------------
+Version 1.0 shipped as Mk14EBR.esp. 1.0.1 is the same content as a small master,
+Mk14EBR.esm (the same plugin type the Creations version uses).
+1. Delete or disable Mk14EBR.esp (a mod manager does this when you install the update).
+   Don't run the .esp and .esm together, or you get two copies of everything.
+2. Rifles and mods you got from 1.0 will disappear from your save, because the plugin's
+   file name changed. New ones turn up in loot and at vendors again, or spawn one from the
+   console (see HOW TO GET IT).
 
 
 UNINSTALLING
@@ -67,6 +79,12 @@ COMPATIBILITY
   shouldn't conflict with other mods.
 - Leveled list mods: the rifle is added by script when you load a save, so it works
   alongside mods that edit the same lists.
+
+
+CHANGELOG
+---------
+1.0.1 - Plugin is now a small master (Mk14EBR.esm) instead of an .esp. No content changes.
+1.0   - First release.
 
 
 CREDITS

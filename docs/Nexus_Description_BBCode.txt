@@ -26,7 +26,10 @@ The rifle is added at runtime to the Old Earth and sniper rifle leveled lists, s
 Starfield. No script extender needed.
 
 [size=4][b]Installation[/b][/size]
-Install with Vortex or Mod Organizer 2 and enable [b]Mk14EBR.esp[/b]. For a manual install, copy Mk14EBR.esp and both Mk14EBR .ba2 files into Starfield\Data and enable the plugin.
+Install with Vortex or Mod Organizer 2 and enable [b]Mk14EBR.esm[/b]. For a manual install, copy Mk14EBR.esm and both Mk14EBR .ba2 files into Starfield\Data and enable the plugin. The plugin is a small master (ESM, light), so it doesn't take a full load order slot.
+
+[size=4][b]Updating from 1.0[/b][/size]
+1.0 shipped as Mk14EBR.esp; 1.0.1 is the same content as a small master, Mk14EBR.esm. Remove or disable the old .esp (don't run both). Rifles from 1.0 disappear from your save because the file name changed; new ones turn up in loot and at vendors, or spawn one from the console.
 
 [size=4][b]Compatibility[/b][/size]
 New records only, with Starfield.esm as the only master. The rifle is added to leveled lists by script, so it works alongside leveled list mods.
